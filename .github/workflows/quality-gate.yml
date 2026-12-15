@@ -20,7 +20,7 @@ jobs:
       - name: Run AccuKnox Code Analysis
         uses: accuknox/accuknox-code-analysis@Vicky
         with:
-          scan_type: "sast, sbom"
+          scan_type: "sast, sbom, sca, secret, iac"
 
           # AccuKnox credentials
           accuknox_token: ${{ secrets.ACCUKNOX_TOKEN }}
