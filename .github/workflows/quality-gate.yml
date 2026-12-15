@@ -24,7 +24,7 @@ jobs:
 
           # AccuKnox credentials
           accuknox_token: ${{ secrets.ACCUKNOX_TOKEN }}
-          accuknox_endpoint: "https://cspm.stage.accuknox.com"
+          accuknox_endpoint: ${{ secrets.ACCUKNOX_ENDPOINT }}
           accuknox_label: "qualitygate"
           quality_gate: true                               
           gate_token: ${{ secrets.ACCUKNOX_GATE_TOKEN }}  
