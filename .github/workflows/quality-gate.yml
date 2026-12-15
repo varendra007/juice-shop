@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v7.0.0
 
       - name: Run AccuKnox Code Analysis
-        uses: accuknox/accuknox-code-analysis@Vicky
+        uses: accuknox/accuknox-code-analysis@v0.17.2
         with:
           scan_type: "sast, sbom"
 
@@ -33,7 +33,4 @@ jobs:
           soft_fail: false
           upload_artifact: true
 
-          # SBOM – image or filesystem (project_name required)
-          # sbom_scan_type: "image"
-          # sbom_image_ref: "juiceshop:notlatest"
           sbom_project_name: "Juice Shop"
